@@ -13,12 +13,27 @@
 > 
 > A1：若出现请求次数过多情况下，可等待1-5分钟后再试
 
-> Q2：
+> Q2：出现登陆失败
+> 
+> A2：再次通过**在线登录**登录正版账号
+
+### 登录原理
+[教程](https://turing158.github.io/minecraft/microsoft/api/xboxlive/2024/07/03/Minecraft%E7%99%BB%E5%BD%95%E8%AE%A4%E8%AF%81%E6%96%B9%E5%BC%8F/)
 
 ---
 
 ## English
 
+Click on the **avatar in the bottom left corner** (default is the Steve avatar), then click the "**+**" sign in the bottom left corner, and select **Online Login**. Wait for the verification code to appear (when the verification code shows up, it will be automatically copied to the clipboard), and a browser will open automatically (if the browser does not open, you can copy the link by clicking on it). You need to enter the **8-digit verification code** (the verification code can be copied by clicking in the launcher), and follow the prompts in the browser to operate until you see the prompt indicating that you can close the browser. After the browser verification is completed, the launcher will automatically check for the existence of a genuine account and retrieve the information of the genuine account.
 
+
+> Q1: "TooManyRequest" appears  
+> A1: If the "Too Many Requests" message appears, wait for 1-5 minutes and try again.
+
+> Q2: Login failure occurs  
+> A2: Log in to your genuine account again via **Online Login**.
+
+### Login Principle
+[Tutorial](https://turing158.github.io/minecraft/microsoft/api/xboxlive/2024/07/03/Minecraft%E7%99%BB%E5%BD%95%E8%AE%A4%E8%AF%81%E6%96%B9%E5%BC%8F/)  
 
 ---
