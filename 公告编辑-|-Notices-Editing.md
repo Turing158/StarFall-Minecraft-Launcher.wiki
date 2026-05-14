@@ -24,9 +24,50 @@ json的格式为：
 文件的解析包含以下规则：
 1. `icon`字段可以为空或不写上去。
 2. `source`为md文件的路径。如果`source`不为空并存在该路径文件，将会覆盖`content`字段的内容
-3. `title`可以为空或不写上去。
-4. 如果`source`不为空，并且`Title`不为空，则使用`Title`字段的值，如果`Title`为空，将会使用md文件的**第一行且去除语法的纯文本**来作为`Title`，如果无法将第一行去除语法的纯文本作为`Title`，那么将会使用md文件的文件名_(去除扩展名)_来作为标题
+3. 所有的文件路径可以是绝对路径，也可以是相对路径，但是不能出现这种路径：`/文件名.文件后缀`
+4. `title`可以为空或不写上去。
+5. 如果`source`不为空，并且`Title`不为空，则使用`Title`字段的值，如果`Title`为空，将会使用md文件的**第一行且去除语法的纯文本**来作为`Title`，如果无法将第一行去除语法的纯文本作为`Title`，那么将会使用md文件的文件名_(去除扩展名)_来作为标题
 ---
+
+**示例**
+
+json的格式为：
+```
+[
+    {
+        "title": "title",
+        "content": "**content**"
+    },
+    {
+        "title": "",
+        "content": "*content*"
+    },
+    {
+        "content": "*content*"
+    },
+    {
+        "title": "title",
+        "icon": "E:\\project\\StarFall-Minecraft-Launcher\\StarFallMC\\bin\\Debug\\net8.0-windows\\SFMCL\\ico.png",
+        "content": "**content**"
+    },
+    {
+        "icon": "./ico.png",
+        "content": "**icon**"
+    },
+    {
+        "icon": "../ico.png",
+        "content": "**icon**"
+    },
+    {
+        "title": "title",
+        "source": "README.md"
+    },{
+        "icon": "./ico.png",
+        "source": "README.md"
+    }
+]
+```
+
 
 ## English
 
